@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/alamnahin/" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com" target="blank">
+  <a href="mailto:nahin.alam@northsouth.edu" target="blank">
     <img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
